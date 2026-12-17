@@ -14,6 +14,7 @@ Computer Science graduate focused on cloud infrastructure and systems administra
 
 ## Selected Work
 
+- [Sanda Private Cloud](https://github.com/Saeedaly22/sanda-private-cloud) — VMware ESXi and CentOS Stream lab documenting a reverse proxy, application VM, and MongoDB database.
 - [Cloud & Infrastructure Portfolio](https://github.com/Saeedaly22/portfolio) — portfolio site presenting cloud, Linux, networking, and DevOps case studies.
 - [Sanda Frontend](https://github.com/Saeedaly22/frontend-sanda) — React and TypeScript frontend for a jobs and workforce platform.
 - [Darbiny](https://github.com/Saeedaly22/darbiny) — Arabic RTL website project.
